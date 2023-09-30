@@ -13,6 +13,8 @@ To assemble one ESP32Cam IR LED, you need the following components:
 
 The total component cost of PCB components for one board is around $0.86!
 
+***
+
 ## ESP32Cam
 
 | Component | Quantities | Link (type/color) |
