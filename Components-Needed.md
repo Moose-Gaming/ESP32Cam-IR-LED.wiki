@@ -1,6 +1,8 @@
-To assemble the ESP32Cam IR LED, you need the following components:
+## PCB
 
-| Designation | Component | Footprint | Quantities | Link |
+To assemble one ESP32Cam IR LED, you need the following components:
+
+| Designation | Component | Footprint | Quantities | Link (type/color) |
 | ------------- | ------------- |  ------------- | ------------- |  ------------- |
 | D1-D24  | IR LED  | THT |  24 | [*link*](https://www.aliexpress.com/item/1005003946239993.html) (F3mm 850nm, 100pcs)
 | R1-R24 | 180R Resistor | 0603 | 24 | [*link*](https://www.aliexpress.com/item/1005001793547200.html) (180R)
@@ -9,4 +11,13 @@ To assemble the ESP32Cam IR LED, you need the following components:
 
 **WARNING!** For some of these (i.e., IR LEDs and 180R Resistors), you need to order more than one lot to fully assemble all five PCBs
 
-The total component cost (excluding the ESP32Cam itself) for one PCB is around $0.86!
+The total component cost of PCB components for one board is around $0.86!
+
+## ESP32Cam
+
+| Component | Quantities | Link (type/color) |
+| ------------- | ------------- |  ------------- |
+| ESP32Cam | 1 | [*link*](https://www.aliexpress.com/item/4001133770461.html) (Board)
+| Lens/Camera | 1 | [*link*](https://www.aliexpress.com/item/1005003040149873.html) (21MM-160 850nm)
+
+**WARNING!** The lens is essential, as it's a special version that lets 850nm IR pass through to the sensor - **a standard OV2640 won't work!**
