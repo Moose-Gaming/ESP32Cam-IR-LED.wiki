@@ -8,7 +8,7 @@ I recommend starting with the 0603 resistors, as it'd be hard to solder them on 
 <img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/BuildPCB2.jpg" width="480" height="375"/>
 
 3. Double-check that all the connections are good and that no two pads are soldered together!
-<img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/BuildPCB3.jpg" width="600" height="325"/>
+<img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/BuildPCB3_1.jpg" width="600" height="325"/>
 
 ## IR LEDs
 1. Place all the LEDs with the longer lead on the right-hand side (the one with `+` marked on the top of the board)
