@@ -24,7 +24,8 @@ I recommend starting with the 0603 resistors, as it'd be hard to solder them on 
 <img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/BuildPCB7.jpg" width="500" height="375"/>
 
 # Pin Headers
-Before soldering, cut off two 8-pin headers from the 40-pin one with wire cutters, and make sure that the headers aren't damaged after cutting them.
+Before soldering, cut off two 8-pin headers from the 40-pin one with wire cutters, 
+and make sure that the headers aren't damaged after cutting them.
 <img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/BuildPCB8.jpg" width="450" height="400"/>
 
 1. Start by placing the pre-cut headers in the holes and solder one pin on each.
