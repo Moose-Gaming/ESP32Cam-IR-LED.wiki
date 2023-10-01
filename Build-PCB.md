@@ -58,3 +58,5 @@ Plug the board in and check if everything is working. If it is, you're good to g
 2. Place it into the headers
 
 You now have an ESP32Cam that can see in the dark!
+
+<img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/Home3.jpg" width="640" height="480"/>
