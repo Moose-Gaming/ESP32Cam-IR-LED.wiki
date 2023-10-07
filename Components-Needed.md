@@ -7,7 +7,7 @@ To assemble one ESP32Cam IR LED, you need the following components:
 | D1-D24  | IR LED  | THT |  24 | [*link*](https://s.click.aliexpress.com/e/_DEHz2m7) (F3mm 850nm, 100pcs)
 | R1-R24 | 180R Resistor | 0603 | 24 | [*link*](https://s.click.aliexpress.com/e/_DCpsGSb) (180R)
 | J1 | USB Micro B | THT | 1 | [*link*](https://s.click.aliexpress.com/e/_Dk41jEf)
-| U1 | 2.54mm Pin Header Female| THT | 1 | [*link*](https://www.aliexpress.com/item/32670983000.html)
+| U1 | 2.54mm Pin Header Female| THT | 1 | [*link*](https://s.click.aliexpress.com/e/_DDOY61v)
 
 **WARNING!** For some of these (i.e., IR LEDs and 180R Resistors), you need to order more than one lot to fully assemble all five PCBs
 
