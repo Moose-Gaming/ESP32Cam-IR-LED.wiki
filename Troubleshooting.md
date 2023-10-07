@@ -1,0 +1,2 @@
+## IR LEDs don't work
+If you point your phone camera and see that some LEDs don't light up, the most probable cause is the 0603 Resistor not making good contact with the pads. Simply redo your solder job and add some flux. If it doesn't work, try again (I got mine working after four tries once - It just isn't easy to make good contact).
