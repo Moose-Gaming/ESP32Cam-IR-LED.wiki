@@ -29,6 +29,6 @@ The total component cost of PCB components for one board is around $0.86!
 ## Programming the ESP32Cam
 You can use one of two options for programming the ESP32Cam:
 * the [MB](https://www.aliexpress.com/item/4001133770461.html) (color/type: 1)
-* an [FTDI Programmer](https://www.aliexpress.com/item/1005001621913221.html) (color/type:  FT232RL Red)
+* an [FTDI Programmer](https://s.click.aliexpress.com/e/_Dezc3Wf) (color/type:  FT232RL Red)
 
 I recommend the MB as it is easier to use.
