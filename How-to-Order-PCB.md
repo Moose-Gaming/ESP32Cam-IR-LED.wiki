@@ -8,4 +8,4 @@ The PCB can be ordered from the manufacturer of your choice, but I recommend/use
 5. Click “Specify a location” in the “Remove Order Number” row. This defines where JLCPCB should place its order number (the location marked “JLCJLCJLCJLC”).
 6. Click on “add to cart” and complete the order.
 
-<img src="https://github.com/MooseGmaing/ESP32Cam-IR-LED/blob/main/Images/How to Order PCB1_1.png" width="800" height="1200"/>
+<img src="https://github.com/Moose-Gaming/ESP32Cam-IR-LED/blob/main/Images/How to Order PCB1_1.png" width="800" height="1200"/>
